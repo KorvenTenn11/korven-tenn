@@ -1,0 +1,2358 @@
+
+/* ========================================
+   KORVEN TENN — MES PROJETS
+======================================== */
+
+.projects-page {
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+}
+
+
+/* ========================================
+   CONTENU PRINCIPAL
+======================================== */
+
+.projects-main {
+
+    width: 89%;
+    max-width: 1800px;
+
+    margin: 0 auto;
+
+    padding-top: 19vh;
+    padding-bottom: 80px;
+
+}
+
+
+/* ========================================
+   TITRE DE LA PAGE
+======================================== */
+
+.page-title {
+
+    font-family: var(--font-title);
+
+    font-size: clamp(48px, 7vw, 125px);
+    font-weight: 400;
+
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+}
+
+.page-title .title-line {
+
+    text-decoration: underline;
+    text-decoration-thickness: 0.085em;
+    text-underline-offset: 0.07em;
+
+    animation-delay: 0.5s;
+
+}
+
+
+/* ========================================
+   PROJETS
+======================================== */
+
+.project {
+
+    width: 100%;
+
+    margin-bottom: 100px;
+
+}
+
+
+/* Titre du projet */
+
+.project-title {
+
+    font-family: "Archivo Black", sans-serif;
+
+    font-size: clamp(19px, 2.3vw, 42px);
+    font-weight: 400;
+
+    line-height: 1.3;
+
+    text-transform: uppercase;
+
+    margin-bottom: 30px;
+
+    animation: textReveal 1s
+        var(--ease) 0.75s both;
+
+}
+
+
+/* Description du projet */
+
+.project-description {
+
+    font-family: var(--font-text);
+
+    font-size: clamp(14px, 1.3vw, 22px);
+    font-weight: 600;
+
+    line-height: 1.55;
+
+    text-align: justify;
+
+    animation: textReveal 1s
+        var(--ease) 0.95s both;
+
+}
+
+.project-description p {
+
+    text-indent: 2em;
+
+    margin-bottom: 24px;
+
+}
+
+.project-description p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* ========================================
+   RESPONSIVE — TABLETTE
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .projects-main {
+        width: 90%;
+    }
+
+    .page-title {
+        margin-bottom: 40px;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE — TÉLÉPHONE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .projects-main {
+
+        width: 90%;
+        padding-top: 130px;
+
+    }
+
+    .page-title {
+
+        font-size: 12vw;
+        margin-bottom: 35px;
+
+    }
+
+    .project-title {
+
+        font-size: 20px;
+        margin-bottom: 20px;
+
+    }
+
+    .project-description {
+
+        font-size: 14px;
+        font-weight: 500;
+
+        line-height: 1.7;
+        text-align: left;
+
+    }
+
+    .project-description p {
+
+        text-indent: 0;
+        margin-bottom: 20px;
+
+    }
+
+    .project {
+
+        margin-bottom: 60px;
+
+    }
+
+}
+
+
+/* ========================================
+   SOUS-SECTIONS DES PROJETS
+======================================== */
+
+.project-section {
+    margin-top: 200px;
+    width: 100%;
+}
+
+.project-section-title {
+
+    font-family: var(--font-title);
+    font-size: clamp(24px, 2.3vw, 40px);
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+.project-section-description {
+
+    font-family: var(--font-text);
+    font-size: clamp(14px, 1.3vw, 22px);
+    font-weight: 600;
+
+    line-height: 1.6;
+
+}
+
+
+/* ========================================
+   LIVRE INTERACTIF
+======================================== */
+
+.flipbook-container {
+
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 45px auto 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#vathini-book {
+
+    width: 100%;
+
+    margin: 0 auto;
+
+    filter: drop-shadow(
+        0 12px 15px rgba(0, 0, 0, 0.15)
+    );
+
+}
+
+
+/* ========================================
+   COMMANDES DU LIVRE
+======================================== */
+
+.book-controls {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-top: 30px;
+
+}
+
+.book-arrow {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: 1px solid var(--text);
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--text);
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        border-color 0.25s ease;
+
+}
+
+.book-arrow:hover:not(:disabled) {
+
+    background: var(--accent);
+    border-color: var(--accent);
+
+    transform: scale(1.08);
+
+}
+
+.book-arrow:disabled {
+
+    opacity: 0.25;
+    cursor: default;
+
+}
+
+#book-counter {
+
+    font-family: var(--font-text);
+    font-size: 14px;
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+/* Indications */
+
+.book-hint {
+
+    margin-top: 18px;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    color: #777777;
+
+    text-align: center;
+
+}
+
+.book-pdf {
+
+    margin-top: 15px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: underline;
+    text-underline-offset: 4px;
+
+    transition: color 0.2s ease;
+
+}
+
+.book-pdf:hover {
+
+    color: #777777;
+
+}
+
+
+/* ========================================
+   SÉPARATEUR JAUNE
+======================================== */
+
+.project-separator {
+
+    width: 85%;
+    height: 4px;
+
+    background: var(--accent);
+
+    margin: 45px auto 0;
+
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .project-section {
+
+        margin-top: 50px;
+
+    }
+
+    .flipbook-container {
+
+        margin-top: 25px;
+
+    }
+
+    .book-controls {
+
+        margin-top: 20px;
+        gap: 20px;
+
+    }
+
+    .book-arrow {
+
+        width: 38px;
+        height: 38px;
+
+    }
+
+    .project-separator {
+
+        width: 100%;
+        height: 3px;
+
+    }
+
+}
+
+
+
+/* ========================================
+   VATHINI — MANÈGE DES LOGOS
+======================================== */
+
+.logo-carousel {
+
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 45px auto 0;
+
+}
+
+
+/* SCÈNE */
+
+.logo-carousel-stage {
+
+    position: relative;
+
+    width: 100%;
+    height: clamp(240px, 38vw, 520px);
+
+    overflow: hidden;
+    isolation: isolate;
+
+}
+
+
+/* OMBRE CENTRALE */
+
+.logo-carousel-stage::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    top: 85%;
+
+    width: 65%;
+    height: 7%;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(0, 0, 0, 0.22) 0%,
+        rgba(0, 0, 0, 0) 72%
+    );
+
+    filter: blur(10px);
+
+    transform: translateX(-50%);
+
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+
+/* LOGOS */
+
+.logo-slide {
+
+    position: absolute;
+
+    top: 45%;
+    left: 50%;
+
+    width: 25%;
+    aspect-ratio: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: none;
+
+    background: transparent;
+
+    cursor: default;
+
+    will-change: transform, opacity;
+
+}
+
+.logo-slide img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    user-select: none;
+    pointer-events: none;
+
+}
+
+
+/* BOUTON PAUSE */
+
+.logo-pause {
+
+    display: block;
+
+    margin: 15px auto 0;
+    padding: 8px 18px;
+
+    border: none;
+    background: transparent;
+
+    color: var(--text);
+
+    font-family: var(--font-text);
+    font-size: 12px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    opacity: 0.6;
+
+    transition: opacity 0.25s ease;
+
+}
+
+.logo-pause:hover,
+.logo-pause:focus-visible {
+
+    opacity: 1;
+
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .logo-carousel {
+
+        margin-top: 25px;
+
+    }
+
+    .logo-carousel-stage {
+
+        height: 240px;
+
+    }
+
+    .logo-slide {
+
+        width: 30%;
+
+    }
+
+    .logo-carousel-stage::before {
+
+        width: 75%;
+        filter: blur(6px);
+
+    }
+
+}
+
+
+/* ========================================
+   VATHINI — MOCKUPS INTERACTIFS
+======================================== */
+
+.web-showcase {
+
+    width: 100%;
+    max-width: 1300px;
+
+    margin: 50px auto 0;
+
+}
+
+
+/* SÉLECTEUR */
+
+.web-device-selector {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+
+    margin-bottom: 40px;
+
+}
+
+.web-device-button {
+
+    padding: 10px 5px;
+
+    border: none;
+    border-bottom: 3px solid transparent;
+
+    background: transparent;
+    color: var(--text);
+
+    font-family: var(--font-text);
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: border-color 0.3s ease;
+
+}
+
+.web-device-button:hover {
+
+    border-color: #FFEC0066;
+
+}
+
+.web-device-button.is-active {
+
+    border-color: #FFEC00;
+    font-weight: 700;
+
+}
+
+
+/* SCÈNE */
+
+.web-device-stage {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+
+    isolation: isolate;
+
+}
+
+
+/* APPAREIL */
+
+.web-device {
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        145deg,
+        #363636,
+        #171717
+    );
+
+    border: 2px solid #454545;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.15),
+        inset 0 0 3px rgba(255, 255, 255, 0.15);
+
+    transition:
+        width 0.65s cubic-bezier(.22, 1, .36, 1),
+        padding 0.65s ease,
+        border-radius 0.65s ease;
+
+}
+
+
+/* ORDINATEUR */
+
+.web-device.desktop {
+
+    width: 95%;
+
+    padding: 16px;
+
+    border-radius: 15px;
+
+}
+
+
+/* TABLETTE */
+
+.web-device.tablet {
+
+    width: 55%;
+    max-width: 650px;
+
+    padding: 22px;
+
+    border-radius: 28px;
+
+}
+
+
+/* TÉLÉPHONE */
+
+.web-device.phone {
+
+    width: 30%;
+    max-width: 350px;
+
+    padding: 12px;
+
+    border-radius: 38px;
+
+}
+
+
+/* CAMÉRA */
+
+.web-device-camera {
+
+    position: absolute;
+
+    top: 5px;
+    left: 50%;
+
+    width: 6px;
+    height: 6px;
+
+    background: #080808;
+
+    border: 1px solid #484848;
+    border-radius: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+}
+
+.web-device.tablet .web-device-camera {
+
+    top: 7px;
+
+}
+
+.web-device.phone .web-device-camera {
+
+    top: 3px;
+
+    width: 5px;
+    height: 5px;
+
+}
+
+
+/* ÉCRAN */
+
+.web-device-screen {
+
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    background: #12120F;
+
+    border-radius: 4px;
+
+    transition:
+        height 0.65s ease,
+        border-radius 0.65s ease;
+
+}
+
+.desktop .web-device-screen {
+
+    aspect-ratio: 16 / 9;
+
+}
+
+.tablet .web-device-screen {
+
+    aspect-ratio: 3 / 4;
+    border-radius: 10px;
+
+}
+
+.phone .web-device-screen {
+
+    aspect-ratio: 390 / 844;
+    border-radius: 25px;
+
+}
+
+
+/* SITE INTERNET INTÉGRÉ */
+
+#vathini-preview {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    border: none;
+
+    transform-origin: top left;
+
+}
+
+
+/* PIED DE L'ORDINATEUR */
+
+.web-device-stand {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+
+}
+
+.web-device-stand[hidden] {
+
+    display: none;
+
+}
+
+.web-stand-neck {
+
+    width: 12%;
+    height: 65px;
+
+    background: linear-gradient(
+        90deg,
+        #999999,
+        #DDDDDD,
+        #AAAAAA
+    );
+
+    clip-path: polygon(
+        15% 0,
+        85% 0,
+        100% 100%,
+        0 100%
+    );
+
+}
+
+.web-stand-base {
+
+    width: 26%;
+    height: 10px;
+
+    background: linear-gradient(
+        #DDDDDD,
+        #999999
+    );
+
+    border-radius: 50% 50% 5px 5px;
+
+}
+
+
+/* OMBRE AU SOL */
+
+.web-device-shadow {
+
+    width: 65%;
+    height: 20px;
+
+    margin-top: 8px;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(0, 0, 0, 0.22),
+        transparent 72%
+    );
+
+    filter: blur(8px);
+
+    pointer-events: none;
+
+}
+
+
+/* INFORMATIONS */
+
+.web-preview-hint {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+    font-family: var(--font-text);
+    font-size: 12px;
+
+    opacity: 0.6;
+
+}
+
+.web-visit-link {
+
+    display: table;
+
+    margin: 20px auto 0;
+    padding: 10px 0;
+
+    border-bottom: 3px solid #FFEC00;
+
+    color: var(--text);
+
+    font-family: var(--font-text);
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: opacity 0.3s ease;
+
+}
+
+.web-visit-link:hover {
+
+    opacity: 0.6;
+
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .web-showcase {
+
+        margin-top: 30px;
+
+    }
+
+    .web-device-selector {
+
+        gap: 18px;
+        margin-bottom: 25px;
+
+    }
+
+    .web-device-button {
+
+        font-size: 12px;
+
+    }
+
+    .web-device.desktop {
+
+        width: 100%;
+        padding: 8px;
+
+    }
+
+    .web-device.tablet {
+
+        width: 80%;
+        padding: 14px;
+
+    }
+
+    .web-device.phone {
+
+        width: 65%;
+        padding: 9px;
+
+    }
+
+    .web-stand-neck {
+
+        height: 30px;
+
+    }
+
+    .web-stand-base {
+
+        height: 5px;
+
+    }
+
+    .web-preview-hint {
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* ========================================
+   VATHINI — POSTS RÉSEAUX
+======================================== */
+
+.social-showcase {
+
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    align-items: center;
+
+    gap: 8%;
+
+    width: 100%;
+
+}
+
+
+/* DESCRIPTION */
+
+.social-description {
+
+    font-family: var(--font-text);
+    font-size: clamp(14px, 1.3vw, 22px);
+    font-weight: 600;
+    line-height: 1.55;
+    text-align: justify;
+
+}
+
+.social-description .project-section-title {
+
+    text-align: left;
+    margin-bottom: 30px;
+
+}
+
+.social-description p {
+
+    text-align: justify;
+    margin-bottom: 15px;
+
+}
+
+.social-description ul {
+
+    padding-left: 25px;
+
+}
+
+.social-description li {
+
+    margin-bottom: 5px;
+
+}
+
+
+/* GALERIE INSTAGRAM */
+
+.social-gallery {
+
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+
+}
+
+.social-grid {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 0;
+
+}
+
+.social-grid img {
+
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    object-fit: contain;
+
+    cursor: zoom-in;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+}
+
+.social-grid img:hover {
+
+    position: relative;
+
+    transform: scale(1.05);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    z-index: 2;
+
+}
+
+.social-gallery figcaption {
+
+    margin-top: 18px;
+
+    text-align: center;
+
+    font-family: var(--font-text);
+    font-size: 14px;
+    font-weight: 600;
+
+}
+
+
+/* VISUALISATION PLEIN ÉCRAN */
+
+.social-lightbox {
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+    max-height: none;
+
+    margin: 0;
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    border: none;
+    background: transparent;
+
+}
+
+.social-lightbox[open] {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.social-lightbox::backdrop {
+
+    background: rgba(0,0,0,0.85);
+
+    backdrop-filter: blur(8px);
+
+}
+
+.social-lightbox img {
+
+    display: block;
+
+    max-width: 90vw;
+    max-height: 90vh;
+
+    object-fit: contain;
+
+    box-shadow: 0 15px 60px rgba(0,0,0,0.3);
+
+}
+
+.social-lightbox-close {
+
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    border: none;
+    background: transparent;
+
+    color: white;
+
+    font-size: 45px;
+
+    cursor: pointer;
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .social-showcase {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+    .social-gallery {
+
+        max-width: 800px;
+        margin: auto;
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .social-description {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.social-description p {
+    text-align: left;
+}
+
+    .social-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .social-gallery figcaption {
+
+        font-size: 12px;
+
+    }
+
+    .social-lightbox-close {
+
+        top: 10px;
+        right: 15px;
+
+    }
+
+}
+
+/* AÉRATION — POSTS RÉSEAUX */
+
+.social-description .project-section-title {
+    margin-bottom: 35px;
+}
+
+.social-description p {
+    margin-bottom: 25px;
+}
+
+.social-description ul {
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.social-description li {
+    font-size: 0.85em;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.social-description p:last-child {
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+.social-gallery figcaption {
+    margin-top: 25px;
+}
+
+.social-showcase {
+    margin-bottom: 60px;
+}
+
+
+
+/* ========================================
+   VATHINI — BRAND SHOWCASE
+======================================== */
+
+.brand-showcase {
+
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 2.4 / 1;
+
+    margin-top: 45px;
+
+    background: linear-gradient(
+        125deg,
+        #F5F1EC 0%,
+        #E9DED1 50%,
+        #D5BFA5 100%
+    );
+
+    border-radius: 30px;
+    overflow: hidden;
+    isolation: isolate;
+
+}
+
+
+/* FILIGRANE VATHINI */
+
+.brand-watermark {
+
+    position: absolute;
+
+    top: 8%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-family: Georgia, serif;
+    font-size: clamp(60px, 15vw, 300px);
+    font-weight: 400;
+
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+
+    color: #B48A5A;
+    opacity: 0.17;
+
+    pointer-events: none;
+    z-index: 0;
+
+}
+
+
+/* ÉCLAIRAGE D'AMBIANCE */
+
+.brand-showcase::before {
+
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: radial-gradient(
+        ellipse at 20% 10%,
+        rgba(255,255,255,0.55),
+        transparent 65%
+    );
+
+    pointer-events: none;
+
+}
+
+
+/* ROLL-UP */
+
+.brand-rollup {
+
+    position: absolute;
+
+    left: 15%;
+    bottom: 7%;
+
+    height: 86%;
+    width: 18%;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    perspective: 1200px;
+
+    z-index: 2;
+
+}
+
+.rollup-mockup {
+
+    position: relative;
+
+    height: 100%;
+    width: auto;
+    aspect-ratio: 800 / 1938;
+
+    display: flex;
+    flex-direction: column;
+
+    transform: rotateY(-8deg);
+
+    filter: drop-shadow(
+        12px 10px 8px rgba(45,30,15,0.20)
+    );
+
+    transition: transform 0.5s ease;
+
+}
+
+.rollup-mockup img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+
+    object-fit: fill;
+
+}
+
+.rollup-top {
+
+    flex-shrink: 0;
+
+    width: 106%;
+    height: 7px;
+
+    margin-left: -3%;
+
+    background: linear-gradient(
+        to bottom,
+        #FFFFFF,
+        #B5B5B5,
+        #777777
+    );
+
+    border-radius: 3px;
+
+}
+
+.rollup-base {
+
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 114%;
+    height: 18px;
+
+    margin-left: -7%;
+
+    background: linear-gradient(
+        to bottom,
+        #fffdf9,
+        #D8D0C7,
+        #6E6A65,
+        #A89B8C
+    );
+
+    border-radius: 5px 5px 8px 8px;
+
+}
+
+.rollup-base::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 35%;
+    height: 6px;
+
+    bottom: -4px;
+    left: 32.5%;
+
+    background: #6E6A65;
+    border-radius: 3px;
+
+}
+
+
+/* CARTES DE VISITE */
+
+.brand-cards {
+
+    position: absolute;
+
+    left: 39%;
+    bottom: 4%;
+
+    width: 37%;
+
+    z-index: 3;
+
+}
+
+.brand-cards img {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    filter: drop-shadow(
+        8px 18px 12px rgba(45,30,15,0.20)
+    );
+
+    transition: transform 0.5s ease;
+
+}
+
+
+/* STYLO */
+
+.brand-pen {
+
+    position: absolute;
+
+    right: 7%;
+    top: 24%;
+
+    width: 25%;
+
+    z-index: 2;
+
+}
+
+.brand-pen img {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    transform: rotate(12deg);
+
+    filter: drop-shadow(
+        8px 16px 7px rgba(45,30,15,0.22)
+    );
+
+    transition: transform 0.5s ease;
+
+}
+
+
+/* ANIMATIONS */
+
+.rollup-mockup:hover {
+
+    transform: rotateY(0deg)
+               translateY(-8px)
+               scale(1.03);
+
+}
+
+.brand-cards:hover img {
+
+    transform: translateY(-10px)
+               scale(1.04);
+
+}
+
+.brand-pen:hover img {
+
+    transform: rotate(12deg)
+               translateY(-10px)
+               scale(1.05);
+
+}
+
+
+/* RESPONSIVE — TABLETTE */
+
+@media (max-width: 1000px) {
+
+    .brand-showcase {
+
+        aspect-ratio: 1.8 / 1;
+        border-radius: 25px;
+
+    }
+
+    .brand-watermark {
+        font-size: 16vw;
+    }
+
+    .brand-rollup {
+        left: 10%;
+        width: 23%;
+    }
+
+    .brand-cards {
+        left: 35%;
+        width: 43%;
+    }
+
+    .brand-pen {
+        right: 5%;
+        width: 29%;
+    }
+
+}
+
+
+/* RESPONSIVE — TÉLÉPHONE */
+
+@media (max-width: 600px) {
+
+    .brand-showcase {
+
+        aspect-ratio: 1 / 1.2;
+
+        border-radius: 20px;
+        margin-top: 25px;
+
+    }
+
+    .brand-watermark {
+
+        top: 8%;
+        font-size: 17vw;
+
+    }
+
+    .brand-rollup {
+
+        left: 6%;
+        bottom: 10%;
+
+        width: 32%;
+        height: 68%;
+
+    }
+
+    .brand-cards {
+
+        left: 39%;
+        bottom: 9%;
+
+        width: 57%;
+
+    }
+
+    .brand-pen {
+
+        right: 5%;
+        top: 25%;
+
+        width: 48%;
+
+    }
+
+}
+
+/* AJUSTEMENT DE LA COMPOSITION HORS-MÉDIA */
+
+@media (min-width: 1001px) {
+
+    .brand-pen {
+        top: 12%;
+        right: 5%;
+    }
+
+    .brand-cards {
+        left: 37%;
+        bottom: 4%;
+    }
+
+}
+
+/* =========================================
+   MAISON JOUFFE
+========================================= */
+
+.jouffe-project {
+    width: 100%;
+    margin-top: 100px;
+}
+
+.jouffe-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+.jouffe-heading {
+    flex: 1;
+}
+
+.jouffe-heading h2 {
+    font-family: var(--font-text);
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.jouffe-date {
+    font-family: var(--font-text);
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.jouffe-logo {
+    width: clamp(100px, 12vw, 180px);
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* PRÉSENTATION */
+
+.jouffe-introduction p {
+    font-family: var(--font-text);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.6;
+    text-align: justify;
+    text-indent: 40px;
+    margin-bottom: 25px;
+}
+
+.jouffe-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.jouffe-skills span {
+    padding: 10px 18px;
+    background: #f0f0f0;
+    border-radius: 5px;
+    font-family: var(--font-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* GALERIES */
+
+.jouffe-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.jouffe-ai-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.jouffe-gallery img,
+.jouffe-ai-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: zoom-in;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.jouffe-gallery img:hover,
+.jouffe-ai-gallery img:hover {
+    position: relative;
+    z-index: 2;
+    transform: scale(1.035);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.jouffe-caption {
+    text-align: center;
+    font-family: var(--font-text);
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 25px;
+}
+
+
+/* VISIONNEUSE */
+
+.jouffe-lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: rgba(15, 15, 15, 0.97);
+    color: white;
+}
+
+.jouffe-lightbox[open] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.jouffe-lightbox figure {
+    margin: 0;
+    width: 80vw;
+    text-align: center;
+}
+
+.jouffe-lightbox figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    margin: auto;
+    object-fit: contain;
+}
+
+.jouffe-lightbox figcaption {
+    margin-top: 20px;
+    font-family: var(--font-text);
+    font-size: 14px;
+}
+
+.jouffe-lightbox button {
+    position: absolute;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 36px;
+    cursor: pointer;
+    padding: 15px;
+    transition: color 0.2s ease;
+}
+
+.jouffe-lightbox button:hover {
+    color: #FFEC00;
+}
+
+.jouffe-lightbox-close {
+    top: 15px;
+    right: 25px;
+}
+
+.jouffe-lightbox-prev {
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.jouffe-lightbox-next {
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .jouffe-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jouffe-ai-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jouffe-ai-gallery img:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .jouffe-project {
+        margin-top: 60px;
+    }
+
+    .jouffe-header {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .jouffe-introduction p {
+        font-size: 16px;
+        text-indent: 20px;
+        text-align: left;
+    }
+
+    .jouffe-gallery,
+    .jouffe-ai-gallery {
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    .jouffe-lightbox-prev {
+        left: 0;
+    }
+
+    .jouffe-lightbox-next {
+        right: 0;
+    }
+
+    .jouffe-lightbox button {
+        font-size: 25px;
+        padding: 8px;
+    }
+}
+
+.jouffe-ai-gallery img {
+    width: auto;
+    height: clamp(180px, 30vw, 450px);
+    min-width: 0;
+    object-fit: contain;
+}
+
+@media (max-width: 1000px) {
+    .jouffe-ai-gallery {
+        flex-wrap: wrap;
+    }
+
+    .jouffe-ai-gallery img {
+        height: clamp(180px, 40vw, 350px);
+        max-width: 100%;
+    }
+}
+
+/* ========================================
+   PROJETS BTS
+======================================== */
+
+.bts-project-separator {
+    width: 100%;
+    height: 3px;
+    background: #FFEC00;
+    margin: 120px 0;
+}
+
+.bts-project-title {
+    font-family: var(--font-text, "Montserrat");
+    font-size: clamp(22px, 2.2vw, 36px);
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.bts-project-intro {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.bts-project-intro p {
+    text-indent: 35px;
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   ESPACE D'EXPOSITION
+======================================== */
+
+.bts-exhibition {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: end;
+    gap: 40px;
+
+    margin-top: 60px;
+    padding: 60px 30px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #F8F6F2,
+        #E4DCD0
+    );
+
+    border-radius: 28px;
+}
+
+.bts-exhibit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+.bts-exhibit h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 30px 0 6px;
+    text-align: center;
+}
+
+.bts-exhibit p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    color: #68645E;
+}
+
+
+/* ========================================
+   TÉLÉPHONE
+======================================== */
+
+.bts-phone-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.bts-phone {
+    width: 78%;
+    max-width: 280px;
+    padding: 7px;
+
+    background: linear-gradient(
+        145deg,
+        #555,
+        #080808 35%,
+        #252525
+    );
+
+    border: 2px solid #555;
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 35px #00000030,
+        inset 0 0 3px #FFFFFF80;
+}
+
+.bts-phone-screen {
+    width: 100%;
+    aspect-ratio: 832 / 1803;
+    overflow: hidden;
+    border-radius: 21px;
+    background: #101318;
+
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.bts-phone-screen:active {
+    cursor: grabbing;
+}
+
+.bts-phone-screen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+}
+
+.bts-phone-arrow {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #121212;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.bts-phone-arrow:hover {
+    background: #FFEC00;
+}
+
+.bts-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 22px;
+}
+
+.bts-pagination button {
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #B6B0A8;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.bts-pagination button.active {
+    background: #121212;
+    transform: scale(1.4);
+}
+
+
+/* ========================================
+   CADRE PHOTO SUR PIED
+======================================== */
+
+.bts-frame-wrapper {
+    position: relative;
+    width: 85%;
+    max-width: 340px;
+    margin-bottom: 35px;
+    isolation: isolate;
+}
+
+/* Pied arrière */
+
+.bts-frame-wrapper::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 22%;
+    height: 55%;
+
+    bottom: -5%;
+    right: 1%;
+
+    background: linear-gradient(
+        90deg,
+        #252525,
+        #555555
+    );
+
+    transform: skewX(24deg);
+    border-radius: 3px;
+
+    box-shadow: 8px 8px 15px #00000020;
+}
+
+.bts-frame {
+    position: relative;
+    padding: 12px;
+    background: #202020;
+
+    border: 2px solid #383838;
+
+    transform: rotate(-4deg);
+
+    box-shadow:
+        12px 20px 25px #00000030,
+        inset 0 0 4px #000000;
+}
+
+.bts-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* ========================================
+   AFFICHE ÉPINGLÉE
+======================================== */
+
+.bts-poster-wrapper {
+    width: 85%;
+    max-width: 340px;
+    margin-bottom: 65px;
+}
+
+.bts-poster {
+    position: relative;
+    transform: rotate(4deg);
+
+    box-shadow:
+        5px 10px 12px #00000025,
+        15px 20px 30px #00000010;
+}
+
+.bts-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Punaise */
+
+.bts-pin {
+    position: absolute;
+    z-index: 2;
+
+    top: -7px;
+    left: 50%;
+
+    width: 17px;
+    height: 17px;
+
+    transform: translateX(-50%);
+
+    background: radial-gradient(
+        circle at 35% 30%,
+        #FFAAAA,
+        #D52B2B 45%,
+        #800C0C
+    );
+
+    border-radius: 50%;
+    box-shadow: 3px 5px 5px #00000045;
+}
+
+
+/* ========================================
+   MENTION
+======================================== */
+
+.bts-disclaimer {
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: center;
+    color: #777;
+    margin: 25px 0 80px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .bts-exhibition {
+        gap: 20px;
+        padding: 40px 20px;
+    }
+
+    .bts-phone-wrapper {
+        gap: 5px;
+    }
+
+    .bts-phone-arrow {
+        width: 25px;
+        height: 25px;
+        font-size: 14px;
+    }
+
+    .bts-frame {
+        padding: 8px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .bts-project-separator {
+        margin: 70px 0;
+    }
+
+    .bts-project-intro {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .bts-exhibition {
+        grid-template-columns: 1fr;
+        gap: 65px;
+        padding: 45px 25px;
+    }
+
+    .bts-phone {
+        width: 75%;
+        max-width: 260px;
+    }
+
+    .bts-frame-wrapper,
+    .bts-poster-wrapper {
+        max-width: 270px;
+        margin-bottom: 10px;
+    }
+
+    .bts-phone-arrow {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+/* ========================================
+   ANIMATION D'APPARITION AU DÉFILEMENT
+======================================== */
+
+.project-reveal {
+    opacity: 0;
+    translate: 0 35px;
+
+    transition:
+        opacity 0.9s var(--ease, ease),
+        translate 0.9s var(--ease, ease);
+
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.project-reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* CORRECTION — TITRE CHARTE GRAPHIQUE */
+
+.projects-main > .project:first-of-type
+> .project-section:first-of-type
+> .project-section-title {
+
+    animation: textReveal 1s var(--ease, ease) 1.15s both;
+    transition: none;
+    translate: none;
+
+}
+
+/* ========================================
+   HARMONISATION DES TITRES DE PROJETS
+======================================== */
+
+.project-title,
+.jouffe-heading h2,
+.bts-project-title {
+
+    font-family: "Archivo Black", sans-serif;
+
+    font-size: clamp(19px, 2.3vw, 42px);
+    font-weight: 400;
+
+    line-height: 1.3;
+    text-transform: uppercase;
+
+}

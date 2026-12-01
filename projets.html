@@ -1,0 +1,813 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes Projets — Korven Tenn</title>
+
+    <meta name="description" content="Découvrez les projets de communication graphique, de design et d'identité visuelle de Korven Tenn.">
+
+    <!-- TYPOGRAPHIES -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bodoni+Moda:wght@400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projets.css">
+
+    <!-- FAVICON -->
+
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+</head>
+
+<body class="projects-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <!-- BOUTON ACCUEIL -->
+
+        <a href="index.html"
+           class="home-button"
+           aria-label="Retour à l'accueil"
+           title="Retour à l'accueil">
+
+            <img src="assets/images/NY1.png"
+                 class="home-frame frame-open"
+                 alt="">
+
+            <img src="assets/images/NY2.png"
+                 class="home-frame frame-half"
+                 alt="">
+
+            <img src="assets/images/NY3.png"
+                 class="home-frame frame-closed"
+                 alt="">
+
+        </a>
+
+        <nav class="navigation" aria-label="Navigation principale">
+
+            <a href="contact.html">Contact</a>
+
+            <a href="projets.html" aria-current="page">
+                Mes Projets
+            </a>
+
+            <a href="style-graphique.html">
+                Style Graphique
+            </a>
+
+            <a href="a-propos.html">
+                Qui suis-je ?
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+
+    <main class="projects-main">
+
+        <!-- TITRE DE LA PAGE -->
+
+        <h1 class="page-title">
+
+            <span class="title-mask">
+                <span class="title-line">
+                    Mes Projets
+                </span>
+            </span>
+
+        </h1>
+
+
+        <!-- PROJET 01 — VATHINI -->
+
+        <article class="project">
+
+            <h2 class="project-title">
+                Création de l’identité visuelle &amp; web de VATHINI
+            </h2>
+
+            <div class="project-description">
+
+                <p>
+                    Pour développer de l’expérience dans le domaine de la communication graphique et stratégique, j’ai créé en août 2026 mon auto-entreprise VATHINI : un studio de créations LEGO® personnalisées.
+                </p>
+
+                <p>
+                    J’ai conçu et développé l’ensemble des éléments constitutifs de la marque, de sa plateforme stratégique à son identité visuelle, en passant par sa communication et son imagerie. Ce travail comprend notamment la création du logo, la définition de la palette chromatique et des typographies, l’élaboration du style de communication sur les réseaux sociaux ainsi que la conception des produits et de leurs visuels, afin de construire un univers de marque cohérent, singulier et reconnaissable tout en accordant son image et ses valeurs.
+                </p>
+
+            </div>
+
+            
+<!-- CHARTE GRAPHIQUE VATHINI -->
+
+<section class="project-section">
+
+    <h3 class="project-section-title">
+        Charte Graphique
+    </h3>
+
+    <p class="project-section-description">
+        Un document de 22 pages décrivant
+        l’utilisation de la Communication,
+        de l’Identité Visuelle, de la Marque
+        et de l’Imagerie.
+    </p>
+
+    <div class="flipbook-container">
+
+        <!-- LIVRE INTERACTIF -->
+
+        <div id="vathini-book"></div>
+
+        <!-- COMMANDES -->
+
+        <div class="book-controls">
+
+            <button
+                id="book-prev"
+                class="book-arrow"
+                aria-label="Page précédente">
+                &#8592;
+            </button>
+
+            <span id="book-counter" aria-live="polite">
+                01 / 22
+            </span>
+
+            <button
+                id="book-next"
+                class="book-arrow"
+                aria-label="Page suivante">
+                &#8594;
+            </button>
+
+        </div>
+
+        <p class="book-hint">
+            Cliquez ou faites glisser les pages
+            pour feuilleter la charte graphique.
+        </p>
+
+        <a
+            class="book-pdf"
+            href="assets/charte-vathini/charte-vathini.pdf"
+            target="_blank"
+            rel="noopener">
+
+            Consulter le document en plein écran &#8599;
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- LOGO ET DÉCLINAISONS VATHINI -->
+
+<section class="project-section">
+
+    <h3 class="project-section-title">
+        Logo et Déclinaisons
+    </h3>
+
+    <p class="project-section-description">
+        Logotype, Submark et Wordmark déclinés pour
+        maximiser l’efficacité de la transmission
+        de l’identité de VATHINI. Version monochrome,
+        négative ou sans fond, le logo de VATHINI
+        s’adapte à tous les supports.
+    </p>
+
+    <!-- CARROUSEL -->
+
+    <div class="logo-carousel" id="vathini-carousel">
+
+        <div class="logo-carousel-stage">
+
+            <button class="logo-slide"
+                    data-name="Wordmark — Déclinaison">
+                <img src="assets/logos-vathini/wordmark-declinaison.png"
+                     alt="Wordmark VATHINI clair">
+            </button>
+
+            <button class="logo-slide"
+                    data-name="Logotype">
+                <img src="assets/logos-vathini/logotype.png"
+                     alt="Logotype principal VATHINI">
+            </button>
+
+            <button class="logo-slide"
+                    data-name="Logotype — Déclinaison">
+                <img src="assets/logos-vathini/logotype-declinaison.png"
+                     alt="Logotype VATHINI clair">
+            </button>
+
+            <button class="logo-slide"
+                    data-name="Submark">
+                <img src="assets/logos-vathini/submark.png"
+                     alt="Submark VATHINI">
+            </button>
+
+            <button class="logo-slide"
+                    data-name="Submark — Déclinaison">
+                <img src="assets/logos-vathini/submark-declinaison.png"
+                     alt="Submark VATHINI clair">
+            </button>
+
+            <button class="logo-slide"
+                    data-name="Wordmark">
+                <img src="assets/logos-vathini/wordmark.png"
+                     alt="Wordmark VATHINI sombre">
+            </button>
+
+        </div>
+
+        <!-- COMMANDES -->
+
+        <button id="logo-pause"
+                class="logo-pause"
+                aria-pressed="false">
+            Mettre en pause
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     CONCEPTION WEB & RESPONSIVE DESIGN
+========================================= -->
+
+<section class="project-section">
+
+    <h3 class="project-section-title">
+        Conception Web & Responsive Design
+    </h3>
+
+    <p class="project-section-description">
+        Conception et développement d'un site
+        internet adapté au e-commerce et à
+        l'identité visuelle de VATHINI.
+        L'interface s'adapte aux différents
+        supports pour garantir une expérience
+        utilisateur cohérente.
+    </p>
+
+
+    <div class="web-showcase">
+
+        <!-- SÉLECTEUR D'APPAREIL -->
+
+        <div class="web-device-selector">
+
+            <button
+                class="web-device-button is-active"
+                data-device="desktop"
+                aria-pressed="true">
+                Ordinateur
+            </button>
+
+            <button
+                class="web-device-button"
+                data-device="tablet"
+                aria-pressed="false">
+                Tablette
+            </button>
+
+            <button
+                class="web-device-button"
+                data-device="phone"
+                aria-pressed="false">
+                Téléphone
+            </button>
+
+        </div>
+
+
+        <!-- MOCKUP -->
+
+        <div class="web-device-stage">
+
+            <div
+                class="web-device desktop"
+                id="web-device">
+
+                <div class="web-device-camera"></div>
+
+                <div class="web-device-screen">
+
+                    <iframe
+                        id="vathini-preview"
+                        src="https://www.vathini.fr"
+                        loading="lazy"
+                        title="Site internet VATHINI">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+            <div class="web-device-stand"
+                 id="web-device-stand">
+
+                <div class="web-stand-neck"></div>
+                <div class="web-stand-base"></div>
+
+            </div>
+
+            <div class="web-device-shadow"></div>
+
+        </div>
+
+
+        <!-- INFORMATIONS -->
+
+        <p class="web-preview-hint">
+            Naviguez directement sur le site
+            depuis l'appareil de votre choix.
+        </p>
+
+        <a
+            class="web-visit-link"
+            href="https://www.vathini.fr"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Visiter le site internet &#8599;
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COMMUNICATION DIGITALE
+========================================= -->
+
+<section class="project-section">
+
+    <div class="social-showcase">
+
+        <div class="social-description">
+
+            <h3 class="project-section-title">
+                Posts Réseaux
+            </h3>
+
+            <p>
+                Élaboration du calendrier éditorial
+                et conception de supports de communication
+                pour Instagram, Facebook et LinkedIn,
+                en cohérence avec l'identité visuelle
+                de VATHINI.
+            </p>
+
+            <ul>
+                <li>Annonce de catalogues.</li>
+                <li>Annonce de produits.</li>
+                <li>Application des règles RGPD et de la consommation.</li>
+                <li>Protection des images de la marque.</li>
+                <li>Conception de stories et de stories à la une.</li>
+                <li>Création de campagnes de teasing.</li>
+                <li>Communication événementielle et saisonnière.</li>
+                <li>Communication institutionnelle et informative.</li>
+                <li>Valorisation des produits par le storytelling visuel.</li>
+                <li>Construction d'une ligne éditoriale et graphique cohérente.</li>
+                <li>Exploitation de rendus 3D et de l'intelligence artificielle à des fins publicitaires.</li>
+                <li>Déclinaison saisonnière de l'identité visuelle.</li>
+                <li>Création de templates graphiques réutilisables.</li>
+            </ul>
+
+            <p>
+                L’objectif est de construire une communication reconnaissable et cohérente, tout en adaptant 
+                l’identité graphique de VATHINI aux différents univers de son catalogue. Chaque publication 
+                associe une approche éditoriale, commerciale et artistique, notamment à travers la mise en scène 
+                immersive des produits et la déclinaison saisonnière des codes graphiques de la marque.
+            </p>
+
+        </div>
+
+        <figure class="social-gallery">
+
+            <div class="social-grid">
+
+                <img src="assets/posts-vathini/buche-noel.webp"
+                     alt="La Bûche de Noël"
+                     loading="lazy">
+
+                <img src="assets/posts-vathini/place-noel.webp"
+                     alt="La Place de Noël"
+                     loading="lazy">
+
+                <img src="assets/posts-vathini/monde-noel.webp"
+                     alt="Le Monde Noël"
+                     loading="lazy">
+
+                <img src="assets/posts-vathini/porche-halloween.webp"
+                     alt="Le Porche d'Halloween"
+                     loading="lazy">
+
+                <img src="assets/posts-vathini/monde-halloween.webp"
+                     alt="Le Monde Halloween"
+                     loading="lazy">
+
+                <img src="assets/posts-vathini/vathini.webp"
+                     alt="Bienvenue chez VATHINI"
+                     loading="lazy">
+
+            </div>
+
+            <figcaption>
+                Exemples de posts Instagram
+            </figcaption>
+
+        </figure>
+
+    </div>
+
+    <dialog class="social-lightbox" id="social-lightbox">
+
+        <button class="social-lightbox-close"
+                aria-label="Fermer">
+            &times;
+        </button>
+
+        <img id="social-lightbox-image" alt="">
+
+    </dialog>
+
+</section>
+
+
+
+<!-- ========================================
+     VATHINI — HORS-MÉDIA
+========================================= -->
+
+<section class="project-section">
+
+    <h3 class="project-section-title">
+        Hors-Média
+    </h3>
+
+    <p class="project-section-description">
+        Conception de supports de communication physique
+        dans le prolongement de l'identité visuelle de VATHINI,
+        afin de renforcer sa visibilité et sa reconnaissance
+        en dehors des canaux numériques.
+    </p>
+
+    <div class="brand-showcase">
+
+        <div class="brand-watermark" aria-hidden="true">
+            VATHINI
+        </div>
+
+        <!-- ROLL-UP -->
+
+        <div class="brand-rollup">
+
+            <div class="rollup-mockup">
+
+                <div class="rollup-top"></div>
+
+                <img src="assets/hors-media-vathini/roll-up.webp"
+                     alt="Roll-up événementiel VATHINI"
+                     loading="lazy">
+
+                <div class="rollup-base"></div>
+
+            </div>
+
+        </div>
+
+        <!-- CARTES DE VISITE -->
+
+        <div class="brand-cards">
+
+            <img src="assets/hors-media-vathini/cartes-visite.webp"
+                 alt="Cartes de visite VATHINI"
+                 loading="lazy">
+
+        </div>
+
+        <!-- STYLO -->
+
+        <div class="brand-pen">
+
+            <img src="assets/hors-media-vathini/stylo.webp"
+                 alt="Stylo publicitaire VATHINI"
+                 loading="lazy">
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+        </article>
+
+        <div class="project-separator"></div>
+
+<article class="project jouffe-project">
+
+    <!-- PRÉSENTATION DU PROJET -->
+
+    <header class="jouffe-header">
+
+        <div class="jouffe-heading">
+            <h2>STAGE EN COMMUNICATION — MAISON JOUFFE</h2>
+
+            <p class="jouffe-date">
+                Du 18 mai au 26 juin 2026
+            </p>
+        </div>
+
+        <img
+            class="jouffe-logo"
+            src="assets/maison-jouffe/logo.jpg"
+            alt="Logo Maison Jouffe"
+        >
+
+    </header>
+
+    <div class="jouffe-introduction">
+
+        <p>
+            Dans le cadre de ma formation en BTS Communication au Pôle Supérieur des Cordeliers de Dinan, j’ai réalisé un stage au sein de la Maison Jouffe, entreprise familiale fondée en 2002, spécialisée dans les spiritueux et exerçant également des activités de cave, de distillerie et de restauration.
+        </p>
+
+        <p>
+            Ma mission consistait à développer des supports de communication visuelle destinés aux réseaux sociaux, principalement Instagram, ainsi qu’à accompagner le développement e-commerce de l’entreprise à travers la valorisation de ses photographies de produits.
+        </p>
+
+        <p>
+            J’ai exploré différentes directions artistiques en m’appuyant sur l’identité, les caractéristiques et l’univers de chaque produit. Ce travail associe composition graphique, retouche photographique, photomontage et exploitation de l’intelligence artificielle générative.
+        </p>
+
+    </div>
+
+    <div class="jouffe-skills">
+        <span>Direction artistique</span>
+        <span>Design graphique</span>
+        <span>Retouche photographique</span>
+        <span>Communication digitale</span>
+        <span>Intelligence artificielle</span>
+    </div>
+
+
+    <!-- CONCEPTION GRAPHIQUE -->
+
+    <section class="project-section">
+
+        <h3 class="project-section-title">
+            Conception Graphique Publicitaire
+        </h3>
+
+        <p class="project-section-description">
+            Création de supports publicitaires réalisés sans recours à l’intelligence artificielle générative. Chaque composition s’appuie sur un univers graphique propre au produit, associant typographie, colorimétrie, photomontage et mise en scène.
+        </p>
+
+        <div class="jouffe-gallery">
+
+            <img src="assets/maison-jouffe/cognac.png"
+                 alt="Création publicitaire — Cognac"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/stered.png"
+                 alt="Création publicitaire — Stered"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/orava.png"
+                 alt="Création publicitaire — Orava"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/baradoz.png"
+                 alt="Création publicitaire — Baradoz"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/abendouar.png"
+                 alt="Création publicitaire — Abendouar"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/baron-oscar.png"
+                 alt="Création publicitaire — Baron Oscar"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/bradmer.png"
+                 alt="Création publicitaire — Bradmer"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/faucheur.png"
+                 alt="Création publicitaire — Faucheur"
+                 loading="lazy">
+
+        </div>
+
+        <p class="jouffe-caption">
+            Sélection de créations graphiques réalisées sans IA générative.
+        </p>
+
+    </section>
+
+
+    <!-- INTELLIGENCE ARTIFICIELLE -->
+
+    <section class="project-section">
+
+        <h3 class="project-section-title">
+            Imagerie Assistée par Intelligence Artificielle
+        </h3>
+
+        <p class="project-section-description">
+            Exploration des possibilités offertes par l’intelligence artificielle générative dans la valorisation photographique des produits. Rédaction et optimisation de prompts, création d’environnements immersifs et recherche de cohérence entre les produits et leurs univers visuels.
+        </p>
+
+        <div class="jouffe-ai-gallery">
+
+            <img src="assets/maison-jouffe/ia-brastis.png"
+                 alt="Mise en scène assistée par IA — Brastis"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/ia-baradoz.png"
+                 alt="Mise en scène assistée par IA — Baradoz"
+                 loading="lazy">
+
+            <img src="assets/maison-jouffe/ia-abendouar.png"
+                 alt="Deux ambiances photographiques — Abendouar"
+                 loading="lazy">
+
+        </div>
+
+        <p class="jouffe-caption">
+            Exemples de mises en scène assistées par intelligence artificielle.
+        </p>
+
+    </section>
+
+</article>
+
+
+<!-- VISIONNEUSE MAISON JOUFFE -->
+
+<dialog class="jouffe-lightbox" id="jouffe-lightbox">
+
+    <button class="jouffe-lightbox-close"
+            aria-label="Fermer la visionneuse">
+        &times;
+    </button>
+
+    <button class="jouffe-lightbox-prev"
+            aria-label="Image précédente">
+        &#8592;
+    </button>
+
+    <figure>
+        <img id="jouffe-lightbox-image" src="" alt="">
+        <figcaption id="jouffe-lightbox-caption"></figcaption>
+    </figure>
+
+    <button class="jouffe-lightbox-next"
+            aria-label="Image suivante">
+        &#8594;
+    </button>
+
+</dialog>
+
+<div class="bts-project-separator"></div>
+
+<article class="bts-project">
+
+    <h2 class="bts-project-title">
+        CRÉATIONS & EXPÉRIMENTATIONS GRAPHIQUES
+    </h2>
+
+    <div class="bts-project-intro">
+        <p>
+            Dans le cadre de ma formation en BTS Communication,
+            j’ai réalisé différents projets graphiques me permettant
+            d’explorer plusieurs domaines de la communication visuelle :
+            la création de contenus pour les réseaux sociaux,
+            le design éditorial et la conception publicitaire.
+        </p>
+
+        <p>
+            Ces exercices m’ont permis de développer ma maîtrise
+            de la composition, de la typographie, de la hiérarchisation
+            de l’information et de l’adaptation graphique aux différents
+            supports et univers de marque.
+        </p>
+    </div>
+
+    <div class="bts-exhibition">
+
+        <!-- CRÉAPILLS -->
+
+        <div class="bts-exhibit">
+
+            <div class="bts-phone-wrapper">
+
+                <button class="bts-phone-arrow" id="bts-prev"
+                        aria-label="Image précédente">
+                    &#8592;
+                </button>
+
+                <div class="bts-phone">
+                    <div class="bts-phone-screen" id="bts-screen">
+                        <img id="bts-screenshot"
+                             src="assets/projets-bts/ss1.jpg"
+                             alt="Publication Créapills 1 sur 9"
+                             draggable="false">
+                    </div>
+                </div>
+
+                <button class="bts-phone-arrow" id="bts-next"
+                        aria-label="Image suivante">
+                    &#8594;
+                </button>
+
+            </div>
+
+            <div class="bts-pagination" id="bts-pagination"></div>
+
+            <h3>Créapills</h3>
+            <p>Communication digitale</p>
+
+        </div>
+
+        <!-- MAGAZINE -->
+
+        <div class="bts-exhibit">
+
+            <div class="bts-frame-wrapper">
+                <div class="bts-frame">
+                    <img src="assets/projets-bts/air-tahiti-nui.png"
+                         alt="Couverture de magazine Air Tahiti Nui">
+                </div>
+            </div>
+
+            <h3>Air Tahiti Nui</h3>
+            <p>Design éditorial</p>
+
+        </div>
+
+        <!-- AFFICHE -->
+
+        <div class="bts-exhibit">
+
+            <div class="bts-poster-wrapper">
+                <div class="bts-poster">
+                    <span class="bts-pin"></span>
+                    <img src="assets/projets-bts/decathlon.png"
+                         alt="Affiche publicitaire Decathlon">
+                </div>
+            </div>
+
+            <h3>Decathlon</h3>
+            <p>Design publicitaire</p>
+
+        </div>
+
+    </div>
+
+    <p class="bts-disclaimer">
+        Projets pédagogiques réalisés dans le cadre du BTS
+        Communication, sans affiliation officielle avec les
+        marques présentées. Les visuels tiers restent la
+        propriété de leurs auteurs respectifs.
+    </p>
+
+</article>
+
+    </main>
+
+        <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
