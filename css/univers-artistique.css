@@ -1355,3 +1355,99 @@ body {
         transition: none;
     }
 }
+
+/* =========================================
+   CORRECTIONS MENU MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        position: relative !important;
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+
+        width: 100%;
+        height: 85px;
+        min-height: 85px;
+        padding: 15px 20px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    /* MASCOTTE À GAUCHE */
+
+    .header .home-button {
+        position: relative !important;
+        top: auto;
+        left: auto;
+        margin: 0;
+        flex-shrink: 0;
+        transform: none;
+    }
+
+    /* HAMBURGER À DROITE */
+
+    .mobile-menu-toggle {
+        position: absolute;
+        top: 50%;
+        right: 20px;
+        left: auto;
+        margin: 0;
+        transform: translateY(-50%);
+    }
+
+    /* MENU PLEINE LARGEUR */
+
+    .header .navigation {
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 10px 25px 25px;
+
+        box-sizing: border-box;
+        grid-template-columns: none;
+    }
+
+    .header .navigation a {
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* COULEURS DU MENU */
+
+    .header .navigation {
+        background: #FAFAFA;
+    }
+
+    .mobile-menu-toggle span {
+        background: #111111;
+    }
+
+    .mobile-menu-toggle span:nth-child(2) {
+        background: #FFEC00;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header .navigation {
+        background: #10032F;
+    }
+
+    .mobile-menu-toggle span {
+        background: #F0E9FC;
+    }
+
+    .mobile-menu-toggle span:nth-child(2) {
+        background: #FFEC00;
+    }
+}
