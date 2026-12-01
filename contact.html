@@ -54,19 +54,35 @@
 
         </a>
 
-        <nav class="navigation" aria-label="Navigation principale">
+        <!-- MENU MOBILE -->
 
-            <a href="contact.html" aria-current="page">
-                Contact
-            </a>
+<button class="mobile-menu-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
 
-            <a href="projets.html">Mes Projets</a>
+    <span></span>
+    <span></span>
+    <span></span>
 
-            <a href="style-graphique.html">Style Graphique</a>
+</button>
 
-            <a href="a-propos.html">Qui suis-je ?</a>
+<!-- NAVIGATION -->
 
-        </nav>
+<nav class="navigation"
+     id="main-navigation"
+     aria-label="Navigation principale">
+
+    <a href="contact.html">Contact</a>
+
+    <a href="projets.html">Mes Projets</a>
+
+    <a href="style-graphique.html">Style Graphique</a>
+
+    <a href="a-propos.html" aria-current="page">Qui suis-je ?</a>
+
+</nav>
 
     </header>
 

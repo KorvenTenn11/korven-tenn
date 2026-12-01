@@ -2183,4 +2183,80 @@ if (bookElement && window.St) {
 
 })();
 
+/* =========================================
+   MENU HAMBURGER RESPONSIVE
+========================================= */
+
+(() => {
+
+    const toggle = document.querySelector(
+        ".mobile-menu-toggle"
+    );
+
+    const navigation = document.querySelector(
+        ".header .navigation"
+    );
+
+    if (!toggle || !navigation) return;
+
+    const mobileScreen = window.matchMedia(
+        "(max-width: 768px)"
+    );
+
+    function setMenu(open) {
+
+        toggle.classList.toggle("is-open", open);
+        navigation.classList.toggle("is-open", open);
+
+        toggle.setAttribute("aria-expanded", String(open));
+
+        toggle.setAttribute(
+            "aria-label",
+            open ? "Fermer le menu" : "Ouvrir le menu"
+        );
+    }
+
+    toggle.addEventListener("click", () => {
+
+        setMenu(!toggle.classList.contains("is-open"));
+
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+            setMenu(false);
+        });
+
+    });
+
+    document.addEventListener("click", event => {
+
+        if (
+            !toggle.contains(event.target) &&
+            !navigation.contains(event.target)
+        ) {
+            setMenu(false);
+        }
+
+    });
+
+    document.addEventListener("keydown", event => {
+
+        if (
+            event.key === "Escape" &&
+            toggle.classList.contains("is-open")
+        ) {
+            setMenu(false);
+            toggle.focus();
+        }
+
+    });
+
+    mobileScreen.addEventListener("change", () => {
+        setMenu(false);
+    });
+
+})();
+
 
